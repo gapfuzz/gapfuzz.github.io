@@ -2,7 +2,7 @@
 
 https://gapfuzz.github.io/
 
-메인 홈은 핵심 소개와 빠른 시작으로 구성합니다. 상단 Overview · Results · How It Works · Resources 탭에서 배경, A·B·C 실험 결과, 아키텍처·검증 루프, 프로젝트 자료를 각각 확인할 수 있습니다.
+메인 홈은 핵심 소개와 빠른 시작으로 구성합니다. 상단 Overview · How It Works · Results · Resources 탭에서 배경, 아키텍처·검증 루프, A·B·C 실험 결과, 프로젝트 자료를 각각 확인할 수 있습니다.
 
 원본 소스와 빌드 절차는 [gapfuzz/Gapfuzz의 site/](https://github.com/gapfuzz/Gapfuzz/tree/main/site)에 있습니다. 이 저장소의 HTML은 생성물이므로 원본을 수정한 뒤 `python3 site/build_site.py`로 다시 만들고 배포 파일을 동기화하세요.
 
